@@ -8,9 +8,9 @@ Download from https://makeself.io (towards the bottom of the page) and then move
 
 ### Building dfsetup.run 
 
-After making your changes to the script files it is a good idea to copy all five files (the four Os scripts and `setup.sh` into a folder which _only_ contains those files. This is because Makeself will create its package from any and all files in the directory you point it to.
+* After making your changes to the script files it is a good idea to copy all five files (the four Os scripts and `setup.sh` into a folder which _only_ contains those files. This is because Makeself will create its package from any and all files in the directory you point it to.
  
-*Go into the `makeself` directory and then run:
+* Go into the `makeself` directory and then run:
 
 `./makeself.sh --keep-umask dfsetup.run "DreamFactory Installer" ./setup.sh` 
 
